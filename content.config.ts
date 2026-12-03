@@ -14,7 +14,8 @@ const postSchema = z.object({
   video: z.string().optional(),
   bigimg: z.string().optional(),
   draft: z.boolean().optional().default(false),
-  toc: z.boolean().optional(),
+  // NOTE: `toc` is a reserved field in Nuxt Content (the generated
+  // table-of-contents), so the Hugo per-page toc flag is not mapped here.
   comments: z.boolean().optional(),
 })
 
