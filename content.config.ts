@@ -14,6 +14,7 @@ const postSchema = z.object({
   video: z.string().optional(),
   bigimg: z.string().optional(),
   draft: z.boolean().optional().default(false),
+  featured: z.boolean().optional().default(false),
   // NOTE: `toc` is a reserved field in Nuxt Content (the generated
   // table-of-contents), so the Hugo per-page toc flag is not mapped here.
   comments: z.boolean().optional(),
@@ -40,6 +41,7 @@ export default defineContentConfig({
         subtitle: z.string().optional(),
         image: z.string().optional(),
         draft: z.boolean().optional().default(false),
+  featured: z.boolean().optional().default(false),
       }),
     }),
   },

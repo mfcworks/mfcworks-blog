@@ -24,9 +24,6 @@ Hugo comes in three versions: Standard, Extended, and Extended/Deploy. The Stand
 4. Verify the installation by typing `hugo help` in the command prompt.
 
 
-{{< figure src="/img/posts/install-hugo/hugo-help-command.png" 
-alt="Hugo help in Command Prompt" 
-attr="Hugo in Command Prompt" 
-attrlink="" >}}  
+:figure-img{src="/img/posts/install-hugo/hugo-help-command.png" alt="Hugo help in Command Prompt" attr="Hugo in Command Prompt" attrlink=""}  
 
 You can check the offical documentation for more installation details [here](https://gohugo.io/installation/).

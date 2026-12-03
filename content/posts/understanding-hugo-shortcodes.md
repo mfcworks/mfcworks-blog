@@ -37,7 +37,7 @@ Here are a few popular Hugo shortcodes and how to use them:
    ```
 
    Rendered output:
-   {{< figure src="/img/posts/img-0.jpg" title="Sample Image" >}}
+   :figure-img{src="/img/posts/img-0.jpg" title="Sample Image"}
    
    This allows you to easily add images with captions and titles, handling image display responsively.
 

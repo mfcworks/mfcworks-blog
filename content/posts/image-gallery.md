@@ -14,4 +14,5 @@ Here’s a custom Hugo shortcode that creates an image gallery in a masonry styl
 ```
 
 **Output**:
-{{< img_gallery  folder="img/travel/" >}}
+::img-gallery{folder="img/travel/"}
+::
