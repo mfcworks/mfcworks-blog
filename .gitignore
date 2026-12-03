@@ -24,3 +24,6 @@ logs
 !.env.example
 
 pnpm-lock.yaml
+# Pagefind index copied in for local dev (regenerate with: npm run build:search,
+# then cp -r .output/public/pagefind public/pagefind)
+public/pagefind/
