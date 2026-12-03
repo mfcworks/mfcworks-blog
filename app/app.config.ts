@@ -38,6 +38,12 @@ export default defineAppConfig({
 
   pagination: { pagerSize: 9 },
 
+  // Section index frontmatter from exampleSite/content/notes/_index.md
+  // (the posts section has no _index.md in the example site).
+  sections: {
+    notes: { title: 'Notes', subtitle: 'Your musings or reading notes' },
+  },
+
   sitemap: { changefreq: 'monthly', priority: 0.5, filename: 'sitemap.xml' },
 
   author: {

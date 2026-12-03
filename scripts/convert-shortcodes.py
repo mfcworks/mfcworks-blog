@@ -49,6 +49,11 @@ def convert(text: str, only: set | None) -> str:
     if want('gist'):
         text = re.sub(r'\{\{<\s*gist\s+(\S+)\s+(\S+)\s*>\}\}',
                       lambda m: f':gist{{user="{m.group(1)}" id="{m.group(2)}"}}', text)
+    # internal links: old Hugo demo URLs -> this port's URL design
+    if want('links'):
+        text = re.sub(r'\]\(/en/posts/2020/([a-z0-9-]+)/\)', r'](/posts/\1/)', text)
+        text = re.sub(r'\]\(/post/2020/([a-z0-9-]+)/\)', r'](/posts/\1/)', text)
+        text = re.sub(r'\]\(/en/([a-z]+)/\)', r'](/\1/)', text)
     # youtube (Hugo built-in, positional arg = id)
     if want('youtube'):
         text = re.sub(r'\{\{<\s*youtube\s+(\S+)\s*>\}\}',

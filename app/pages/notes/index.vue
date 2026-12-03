@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const config = useAppConfig()
+const sections = config.sections as any
 const pageSize = (config.pagination as any).pagerSize ?? 9
 const page = ref(1)
 const { data: notes } = await useAsyncData('notes-list', () =>
@@ -10,7 +11,7 @@ useLightbiSeo({ title: 'Notes' })
 </script>
 
 <template>
-  <PageHeader title="Notes" section="notes" centered />
+  <PageHeader :title="sections.notes.title" :subtitle="sections.notes.subtitle" section="notes" centered />
   <div class="container" role="main">
     <div class="row justify-content-md-center">
       <PostPreviewNotes v-for="note in paged" :key="note.path" :item="note" />
