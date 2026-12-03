@@ -1,4 +1,5 @@
 <script setup lang="ts">
+const localePath = useLocalePath()
 defineOptions({ inheritAttrs: false })
 // Port of lightbi/layouts/shortcodes/carousel.html:
 // Bootstrap carousel of posts whose frontmatter sets `featured: true`.
@@ -29,7 +30,7 @@ const { data: featured } = await useAsyncData('carousel-featured', () =>
                     <p class="card-text">{{ post.description }}</p>
                     <p class="card-text">
                       <small class="text-muted">
-                        <NuxtLink class="post-read-more" :to="post.path">Read more</NuxtLink>
+                        <NuxtLink class="post-read-more" :to="localePath(post.path)">{{ $t('readMore') }}</NuxtLink>
                       </small>
                     </p>
                   </div>

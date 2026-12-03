@@ -11,7 +11,6 @@
   "readTime": "minuta",
   "words": "riječi",
   "pageNotFound": "Whoops, ova stranica ne postoji. Idemo dalje. (404 error)",
-  "poweredBy": "Powered by <a href=\"https://gohugo.io\">Hugo</a> & <a href=\"https://github.com/binokochumolvarghese/lightbi-hugo\">Lightbi.</a>&nbsp; Made with ❤ by <a href=\"https://binovarghese.com\">Bino</a>",
   "toggleNavigation": "Uključi/isključi navigaciju",
   "languageSwitcherLabel": "Jezik",
   "gcseLabelShort": "Traži",

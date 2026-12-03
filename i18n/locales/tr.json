@@ -11,7 +11,6 @@
   "readTime": "dakika",
   "words": "kelime",
   "pageNotFound": "Ups, bu sayfa mevcut değil. Başka bir yöne ilerleyin. (404 hatası)",
-  "poweredBy": "Powered by <a href=\"https://gohugo.io\">Hugo</a> & <a href=\"https://github.com/binokochumolvarghese/lightbi-hugo\">Lightbi.</a>&nbsp; Made with ❤ by <a href=\"https://binovarghese.com\">Bino</a>",
   "toggleNavigation": "Gezinmeyi aktifleştirin",
   "languageSwitcherLabel": "Dil",
   "gcseLabelShort": "Arama",

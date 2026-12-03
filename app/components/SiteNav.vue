@@ -4,8 +4,7 @@ const route = useRoute()
 const localePath = useLocalePath()
 const switchLocalePath = useSwitchLocalePath()
 const { locale, locales } = useI18n()
-const availableLocales = computed(() =>
-  (locales.value as any[]).filter((l: any) => l.code !== locale.value))
+const allLocales = computed(() => locales.value as any[])
 const menu = [...(config.menu as any).main].sort((a: any, b: any) => a.weight - b.weight)
 
 function isActive(item: any): boolean {
@@ -49,13 +48,16 @@ function isActive(item: any): boolean {
                 </template>
 
                 <li class="nav-item dropdown">
-                  <a class="nav-link d-flex align-items-center gap-1 dropdown-toggle" href="#" role="button"
-                    data-bs-toggle="dropdown" aria-expanded="false">
-                    <i class="bi bi-translate" /> {{ $t('languageSwitcherLabel') }}
-                  </a>
+                  <button class="lang-switcher border-0 bg-transparent d-flex align-items-center gap-1" type="button"
+                    data-bs-toggle="dropdown" aria-expanded="false" aria-label="Switch language">
+                    <span>{{ locale.toUpperCase() }}</span>
+                    <i class="bi bi-chevron-down chevron-icon" style="font-size:0.6rem;" />
+                  </button>
                   <ul class="dropdown-menu dropdown-menu-end">
-                    <li v-for="loc in availableLocales" :key="loc.code">
-                      <NuxtLink class="dropdown-item" :to="switchLocalePath(loc.code)">{{ loc.name }}</NuxtLink>
+                    <li v-for="loc in allLocales" :key="loc.code">
+                      <NuxtLink class="dropdown-item" :class="{ active: loc.code === locale }"
+                        :aria-current="loc.code === locale ? 'page' : undefined"
+                        :to="switchLocalePath(loc.code)">{{ loc.name }}</NuxtLink>
                     </li>
                   </ul>
                 </li>

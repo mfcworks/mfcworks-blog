@@ -11,7 +11,6 @@
   "readTime": "minuti",
   "words": "parole",
   "pageNotFound": "Ops, questa pagina non esiste. (errore 404)",
-  "poweredBy": "Powered by <a href=\"https://gohugo.io\">Hugo</a> & <a href=\"https://github.com/binokochumolvarghese/lightbi-hugo\">Lightbi.</a>&nbsp; Made with ❤ by <a href=\"https://binovarghese.com\">Bino</a>",
   "toggleNavigation": "Attiva/disattiva la navigazione",
   "languageSwitcherLabel": "Linguaggio",
   "gcseLabelShort": "Cerca",

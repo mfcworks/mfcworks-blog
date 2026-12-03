@@ -11,7 +11,6 @@
   "readTime": "минут",
   "words": "слова",
   "pageNotFound": "Уууупс, страница не найдена. Поищите ещё. (ошибка 404)",
-  "poweredBy": "Powered by <a href=\"https://gohugo.io\">Hugo</a> & <a href=\"https://github.com/binokochumolvarghese/lightbi-hugo\">Lightbi.</a>&nbsp; Made with ❤ by <a href=\"https://binovarghese.com\">Bino</a>",
   "toggleNavigation": "Навигация",
   "languageSwitcherLabel": "Язык",
   "gcseLabelShort": "Поиск",

@@ -11,7 +11,6 @@
   "readTime": "分間",
   "words": "言葉",
   "pageNotFound": "おっと、このページが存在しない。他にあたってください。（404エラー）",
-  "poweredBy": "Powered by <a href=\"https://gohugo.io\">Hugo</a> & <a href=\"https://github.com/binokochumolvarghese/lightbi-hugo\">Lightbi.</a>&nbsp; Made with ❤ by <a href=\"https://binovarghese.com\">Bino</a>",
   "toggleNavigation": "メニューを切り替え",
   "languageSwitcherLabel": "言語",
   "gcseLabelShort": "検索",

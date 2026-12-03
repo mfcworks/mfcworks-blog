@@ -11,7 +11,6 @@
   "readTime": "minutoj",
   "words": "vortoj",
   "pageNotFound": "Ups, ĉi tiu paĝo ne ekzistas. (404 Error)",
-  "poweredBy": "Powered by <a href=\"https://gohugo.io\">Hugo</a> & <a href=\"https://github.com/binokochumolvarghese/lightbi-hugo\">Lightbi.</a>&nbsp; Made with ❤ by <a href=\"https://binovarghese.com\">Bino</a>",
   "toggleNavigation": "Navigacio",
   "languageSwitcherLabel": "Lingvo",
   "gcseLabelShort": "Serĉi",

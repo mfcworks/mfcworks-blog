@@ -11,7 +11,6 @@
   "readTime": "minutter",
   "words": "ord",
   "pageNotFound": "Oisann! Denne siden finnes visst ikke. Prøv noe annet. (404 feil)",
-  "poweredBy": "Powered by <a href=\"https://gohugo.io\">Hugo</a> & <a href=\"https://github.com/binokochumolvarghese/lightbi-hugo\">Lightbi.</a>&nbsp; Made with ❤ by <a href=\"https://binovarghese.com\">Bino</a>",
   "toggleNavigation": "Navigasjon på/av",
   "languageSwitcherLabel": "Språk",
   "gcseLabelShort": "Søk",

@@ -11,7 +11,6 @@
   "readTime": "minute | minutes",
   "words": "word | words",
   "pageNotFound": "Whoops, this page doesn't exist. Move along. (404 error)",
-  "poweredBy": "Powered by <a href=\"https://gohugo.io\">Hugo</a> & <a href=\"https://github.com/binokochumolvarghese/lightbi-hugo\">Lightbi.</a>&nbsp; Made with ❤ by <a href=\"https://binovarghese.com\">Bino</a>",
   "toggleNavigation": "Toggle navigation",
   "languageSwitcherLabel": "Language",
   "gcseLabelShort": "Search",
