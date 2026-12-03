@@ -1,10 +1,11 @@
 <script setup lang="ts">
 defineProps<{ item: any }>()
+const localePath = useLocalePath()
 </script>
 
 <template>
   <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 mb-4">
-    <NuxtLink :to="item.path">
+    <NuxtLink :to="localePath(item.path)">
       <div class="card single-post-card h-100 shadow-effect bg-faded-light border rounded-4">
         <img v-if="item.image" :src="item.image" :alt="item.title" class="card-img-top img-fluid lazyload">
         <video v-if="item.video" loop autoplay muted playsinline class="img-title">
@@ -18,7 +19,7 @@ defineProps<{ item: any }>()
           {{ item.description }}
         </div>
           <div class="read-more-section">
-          <p class="small text-muted text-decoration-none">Read more <i class="bi bi-arrow-right" /></p>
+          <p class="small text-muted text-decoration-none">{{ $t('readMore') }} <i class="bi bi-arrow-right" /></p>
         </div>
         </div>
       </div>

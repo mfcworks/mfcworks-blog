@@ -15,6 +15,7 @@ const tags = computed(() => {
     .map(([name, pages]) => ({ name, pages, count: pages.length }))
     .sort((a, b) => b.count - a.count)
 })
+const localePath = useLocalePath()
 useLightbiSeo({ title: 'Tags' })
 </script>
 
@@ -36,9 +37,9 @@ useLightbiSeo({ title: 'Tags' })
             </h2>
             <div :id="`collapse-${urlize(tag.name)}`" class="accordion-collapse collapse">
               <div class="accordion-body">
-                <NuxtLink :to="`/tags/${urlize(tag.name)}/`" class="post-title list-group-item view-all">View all</NuxtLink>
+                <NuxtLink :to="localePath(`/tags/${urlize(tag.name)}/`)" class="post-title list-group-item view-all">View all</NuxtLink>
                 <div class="list-group">
-                  <NuxtLink v-for="item in tag.pages" :key="item.path" :to="item.path" class="list-group-item">
+                  <NuxtLink v-for="item in tag.pages" :key="item.path" :to="localePath(item.path)" class="list-group-item">
                     {{ item.title }}
                   </NuxtLink>
                 </div>

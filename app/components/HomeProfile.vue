@@ -1,6 +1,7 @@
 <script setup lang="ts">
 defineProps<{ posts: any[], notes: any[] }>()
 const config = useAppConfig()
+const localePath = useLocalePath()
 const params = config.params as any
 </script>
 
@@ -13,7 +14,7 @@ const params = config.params as any
           <p>{{ params.profileWelcomeSubHeading }}</p>
           <p>{{ params.profileShortbio }}</p>
           <p>{{ params.profileExploreText }}</p>
-          <NuxtLink to="/about/">
+          <NuxtLink :to="localePath('/about/')">
             <button type="button" class="btn btn-success bg-cgreen mt-2">Explore</button>
           </NuxtLink>
         </div>
@@ -44,7 +45,7 @@ const params = config.params as any
         <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
           <div class="row">
             <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6 mb-4">
-              <NuxtLink to="/posts/" class="link-underline position-relative d-inline-block">
+              <NuxtLink :to="localePath('/posts/')" class="link-underline position-relative d-inline-block">
                 Browse all <i class="bi bi-arrow-right" />
               </NuxtLink>
             </div>
@@ -73,7 +74,7 @@ const params = config.params as any
         <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 mb-4">
           <div class="row">
             <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6 mb-4">
-              <NuxtLink to="/notes/" class="link-underline position-relative d-inline-block">
+              <NuxtLink :to="localePath('/notes/')" class="link-underline position-relative d-inline-block">
                 Browse all <i class="bi bi-arrow-right" />
               </NuxtLink>
             </div>

@@ -1,9 +1,9 @@
 // Equivalent of Hugo's `02 January 2006` date layout (en).
-export function formatDate(value: string | Date | undefined | null): string {
+export function formatDate(value: string | Date | undefined | null, locale = 'en-GB'): string {
   if (!value) return ''
   const d = value instanceof Date ? value : new Date(value)
   if (Number.isNaN(d.getTime())) return String(value)
-  return new Intl.DateTimeFormat('en-GB', {
+  return new Intl.DateTimeFormat(locale, {
     day: '2-digit',
     month: 'long',
     year: 'numeric',

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const config = useAppConfig()
+const localePath = useLocalePath()
 const params = config.params as any
 const author = config.author as any
 const year = new Date().getFullYear()
@@ -47,7 +48,7 @@ const icons = computed(() =>
             <template v-if="params.since">{{ params.since }} - {{ year }}</template>
             <template v-else>{{ year }}</template>
             &nbsp;&bull;&nbsp;
-            <NuxtLink to="/">{{ config.title }}</NuxtLink>
+            <NuxtLink :to="localePath('/')">{{ config.title }}</NuxtLink>
           </p>
           <!-- Please don't remove this, keep my open source work credited. -->
           <p class="credits theme-by text-muted small">

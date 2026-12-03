@@ -1,15 +1,17 @@
 <script setup lang="ts">
 const route = useRoute()
+const { locale } = useI18n()
+const cpath = computed(() => contentPath(route.path, locale.value))
 const config = useAppConfig()
 const limit = (config.params as any).relatedContentLimit ?? 3
 const { data: item } = await useAsyncData('note-' + route.path, () =>
-  queryCollection('notes').path(route.path).first())
+  queryCollection('notes').path(cpath.value).first())
 if (!item.value) {
   throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
 }
 const { data: siblings } = await useAsyncData('note-siblings', () =>
   queryCollection('notes').where('draft', '=', false).order('date', 'ASC').all())
-const currentPath = route.path.replace(/\/$/, '')
+const currentPath = cpath.value.replace(/\/$/, '')
 const idx = computed(() => (siblings.value ?? []).findIndex((p: any) => p.path === currentPath))
 const prev = computed(() => (idx.value > 0 ? siblings.value![idx.value - 1] : null))
 const next = computed(() =>

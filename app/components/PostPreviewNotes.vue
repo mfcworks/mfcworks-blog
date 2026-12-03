@@ -1,5 +1,6 @@
 <script setup lang="ts">
 defineProps<{ item: any }>()
+const localePath = useLocalePath()
 </script>
 
 <template>
@@ -25,11 +26,11 @@ defineProps<{ item: any }>()
       <div class="card-footer text-secondary d-flex justify-content-between align-items-center px-4 py-3 rounded-bottom-4">
         <div class="blog-tags flex-grow-1 small">
           <i class="bi bi-tags-fill text-success" />
-          <NuxtLink v-for="tag in (item.tags ?? [])" :key="tag" :to="`/tags/${urlize(tag)}/`"
+          <NuxtLink v-for="tag in (item.tags ?? [])" :key="tag" :to="localePath(`/tags/${urlize(tag)}/`)"
             class="tag-pill text-decoration-none rounded-4 me-1">{{ tag }}</NuxtLink>
         </div>
         <div class="small">
-          <NuxtLink :to="item.path" class="tag-pill text-decoration-none rounded-4 me-1 small">Link</NuxtLink>
+          <NuxtLink :to="localePath(item.path)" class="tag-pill text-decoration-none rounded-4 me-1 small">Link</NuxtLink>
         </div>
       </div>
     </div>

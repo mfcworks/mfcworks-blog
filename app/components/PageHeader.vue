@@ -8,6 +8,7 @@ withDefaults(defineProps<{
   tagHeading?: boolean
 }>(), { centered: false, tagHeading: false })
 const config = useAppConfig()
+const localePath = useLocalePath()
 const params = config.params as any
 </script>
 
@@ -18,7 +19,7 @@ const params = config.params as any
         <div class="row">
           <div v-if="!centered" class="col-sm-12 col-md-10 offset-md-1 col-lg-8 offset-lg-2">
             <div v-if="section" class="post-breadcrumb text-muted mb-2">
-              <NuxtLink :to="`/${section}/`">&larr; {{ section }}</NuxtLink>
+              <NuxtLink :to="localePath(`/${section}/`)">&larr; {{ section }}</NuxtLink>
             </div>
             <div class="content-heading">
               <h1 class="fw-medium lh-1">{{ title }}</h1>

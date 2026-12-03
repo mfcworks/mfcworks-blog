@@ -1,6 +1,8 @@
 <script setup lang="ts">
+const route = useRoute()
+const { locale } = useI18n()
 const { data: page } = await useAsyncData('page-about', () =>
-  queryCollection('pages').path('/about').first())
+  queryCollection('pages').path(contentPath(route.path, locale.value)).first())
 if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
 }

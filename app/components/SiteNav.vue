@@ -1,11 +1,17 @@
 <script setup lang="ts">
 const config = useAppConfig()
 const route = useRoute()
+const localePath = useLocalePath()
+const switchLocalePath = useSwitchLocalePath()
+const { locale, locales } = useI18n()
+const availableLocales = computed(() =>
+  (locales.value as any[]).filter((l: any) => l.code !== locale.value))
 const menu = [...(config.menu as any).main].sort((a: any, b: any) => a.weight - b.weight)
 
 function isActive(item: any): boolean {
-  if (item.url === '/') return route.path === '/'
-  return route.path.startsWith(item.url)
+  const target = localePath(item.url)
+  if (item.url === '/') return route.path === target
+  return route.path.startsWith(target)
 }
 </script>
 
@@ -15,9 +21,9 @@ function isActive(item: any): boolean {
       <div class="col-sm-12 col-md-12 col-lg-10 col-xl-10">
         <nav class="navbar navbar-expand-lg navbar-light fixed-top p-0">
           <div class="container">
-            <NuxtLink class="navbar-brand fw-bold" to="/">{{ config.title }}</NuxtLink>
+            <NuxtLink class="navbar-brand fw-bold" :to="localePath('/')">{{ config.title }}</NuxtLink>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+              aria-controls="navbarNav" aria-expanded="false" :aria-label="$t('toggleNavigation')">
               <span class="navbar-toggler-icon" />
             </button>
 
@@ -31,18 +37,28 @@ function isActive(item: any): boolean {
                     </a>
                     <ul class="dropdown-menu dropdown-menu-end">
                       <li v-for="child in item.children" :key="child.name">
-                        <NuxtLink class="dropdown-item" :to="child.url">{{ child.name }}</NuxtLink>
+                        <NuxtLink class="dropdown-item" :to="localePath(child.url)">{{ child.name }}</NuxtLink>
                       </li>
                     </ul>
                   </li>
                   <li v-else class="nav-item">
-                    <NuxtLink class="nav-link" :class="{ active: isActive(item) }" :title="item.name" :to="item.url">
+                    <NuxtLink class="nav-link" :class="{ active: isActive(item) }" :title="item.name" :to="localePath(item.url)">
                       {{ item.name }}
                     </NuxtLink>
                   </li>
                 </template>
 
-                <!-- Language switcher: enabled in the i18n step (Step 21) -->
+                <li class="nav-item dropdown">
+                  <a class="nav-link d-flex align-items-center gap-1 dropdown-toggle" href="#" role="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="bi bi-translate" /> {{ $t('languageSwitcherLabel') }}
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li v-for="loc in availableLocales" :key="loc.code">
+                      <NuxtLink class="dropdown-item" :to="switchLocalePath(loc.code)">{{ loc.name }}</NuxtLink>
+                    </li>
+                  </ul>
+                </li>
 
                 <!-- Theme switcher: behaviour is wired in the dark-mode step (Step 15) -->
                 <li class="nav-item nav-link">
