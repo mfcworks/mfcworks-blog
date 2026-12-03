@@ -1570,7 +1570,8 @@ ul.share li:hover .fab {
 
 [data-theme="dark"] #dark-mode-toggle::before { content: "\f5a2"; }
 
-@import "highlight.scss"; // useHLJS = true in site params
+// Code highlighting is done by Shiki (Nuxt Content), not Highlight.js,
+// so highlight.scss is intentionally not imported (Step 19 decision).
 
 @import "codeblock.scss";
 @import "custom.scss";

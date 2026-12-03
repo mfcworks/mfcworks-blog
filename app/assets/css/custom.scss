@@ -408,3 +408,18 @@ ul.share li a:hover svg {
   transform: scale(1.35);
   opacity: 1;
 }
+
+/* ============================================================
+   Nuxt port additions (Step 19): Shiki dual-theme switching.
+   Shiki emits --shiki-default / --shiki-dark variables; map the
+   dark set onto [data-theme="dark"] (the theme attribute used by
+   dark-mode.js instead of a .dark class).
+   ============================================================ */
+[data-theme="dark"] .shiki,
+[data-theme="dark"] .shiki span {
+  color: var(--shiki-dark) !important;
+  background-color: var(--shiki-dark-bg) !important;
+  font-style: var(--shiki-dark-font-style) !important;
+  font-weight: var(--shiki-dark-font-weight) !important;
+  text-decoration: var(--shiki-dark-text-decoration) !important;
+}

@@ -26,7 +26,7 @@ Here are a few popular Hugo shortcodes and how to use them:
    {{</* youtube 3qHkcs3kG44 */>}}
    ```
    Rendered output:
-   {{< youtube 3qHkcs3kG44 >}}
+   :youtube{id="3qHkcs3kG44"}
 
    This shortcode takes a YouTube video ID, simplifying the process of embedding videos on your page.
 
@@ -48,7 +48,7 @@ Here are a few popular Hugo shortcodes and how to use them:
    {{/*< gist spf13 7896402 > */}}
    ```
    Rendered:
-   {{< gist spf13 7896402 >}}
+   :gist{user="spf13" id="7896402"}
 
    This integrates GitHub Gists by taking the username and gist ID, perfect for adding code snippets from GitHub.
 

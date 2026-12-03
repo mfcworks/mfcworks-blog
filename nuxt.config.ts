@@ -8,6 +8,18 @@ export default defineNuxtConfig({
     '~/assets/css/main.scss',
   ],
   devtools: { enabled: true },
+  content: {
+    build: {
+      markdown: {
+        // Highlight policy (Step 19 decision): use Nuxt Content's built-in
+        // Shiki instead of the Hugo original's Highlight.js. Dual theme is
+        // switched by the [data-theme="dark"] CSS in custom.scss.
+        highlight: {
+          theme: { default: 'github-light', dark: 'github-dark' },
+        },
+      },
+    },
+  },
   compatibilityDate: '2024-04-03',
   vite: {
     server: {
