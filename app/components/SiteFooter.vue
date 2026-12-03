@@ -52,9 +52,9 @@ const icons = computed(() =>
           </p>
           <!-- Please don't remove this, keep my open source work credited. -->
           <p class="credits theme-by text-muted small">
-            Powered by <a href="https://nuxt.com">Nuxt</a> &amp;
-            <a href="https://github.com/binokochumolvarghese/lightbi-hugo">Lightbi</a>.&nbsp;
-            Made with ❤ by <a href="https://binovarghese.com">Bino</a>
+            Powered by <a href="https://nuxt.com">Nuxt</a>. Original theme:
+            <a href="https://github.com/binokochumolvarghese/lightbi-hugo">Lightbi</a>
+            by <a href="https://binovarghese.com">Bino</a>
           </p>
         </div>
       </div>
