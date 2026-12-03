@@ -1,0 +1,14 @@
+# Cloudflare Workers deployment: the site is fully static
+# (`npm run build:search` = nuxt generate + Pagefind index), so it is
+# served as Workers Static Assets with no Worker script.
+#
+# Cloudflare Workers Builds (GitHub integration) settings:
+#   Build command:   npm run build:search
+#   Deploy command:  npx wrangler deploy
+name = "mfcworks-blog"
+compatibility_date = "2026-12-03"
+
+[assets]
+directory = ".output/public"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
