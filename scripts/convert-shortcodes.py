@@ -38,7 +38,7 @@ def convert(text: str, only: set | None) -> str:
     # details pair (positional arg = summary)
     if want('details'):
         text = re.sub(r'\{\{<\s*details\s+"([^"]*)"\s*>\}\}',
-                      lambda m: f'::details{{summary="{m.group(1)}"}}', text)
+                      lambda m: f'::details-block{{summary="{m.group(1)}"}}', text)
         text = re.sub(r'\{\{<\s*/details\s*>\}\}', '::', text)
     # columns / column / endcolumns -> named slots
     if want('columns'):

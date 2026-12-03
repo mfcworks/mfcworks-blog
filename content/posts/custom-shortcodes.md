@@ -72,7 +72,7 @@ Some placeholder content for the collapse component. This panel is hidden by def
 ```
 
 ##### Output
-::details{summary="This is the details title (click to expand)"}
+::details-block{summary="This is the details title (click to expand)"}
 Some placeholder content for the collapse component. This panel is hidden by default but revealed when the user activates the relevant trigger.
 ::
  
