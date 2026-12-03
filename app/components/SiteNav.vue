@@ -20,7 +20,7 @@ function isActive(item: any): boolean {
       <div class="col-sm-12 col-md-12 col-lg-10 col-xl-10">
         <nav class="navbar navbar-expand-lg navbar-light fixed-top p-0">
           <div class="container">
-            <NuxtLink class="navbar-brand fw-bold" :to="localePath('/')">{{ config.title }}</NuxtLink>
+            <NuxtLink class="navbar-brand" :to="localePath('/')">{{ config.title }}</NuxtLink>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
               aria-controls="navbarNav" aria-expanded="false" :aria-label="$t('toggleNavigation')">
               <span class="navbar-toggler-icon" />
