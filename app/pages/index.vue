@@ -1,7 +1,3 @@
-<script setup>
-const config = useAppConfig()
-</script>
-
 <template>
-  <navigation />
+  <div />
 </template>
