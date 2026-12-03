@@ -1,4 +1,5 @@
 <script setup lang="ts">
+defineOptions({ inheritAttrs: false })
 // Port of lightbi/layouts/shortcodes/carousel.html:
 // Bootstrap carousel of posts whose frontmatter sets `featured: true`.
 const { data: featured } = await useAsyncData('carousel-featured', () =>

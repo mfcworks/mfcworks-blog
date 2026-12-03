@@ -19,12 +19,12 @@ Displays information in a card format.
 ```
 
 ##### Output
-{{< info_cards header="lorem-ipsum" title="What is Lorem Ipsum?" content="Lorem Ipsum is simply dummy text of the printing and typesetting industry.">}}
+:info-cards{header="lorem-ipsum" title="What is Lorem Ipsum?" content="Lorem Ipsum is simply dummy text of the printing and typesetting industry."}
 
-{{< info_cards role="success" header="lorem-ipsum" title="What is Lorem Ipsum?" content="Lorem Ipsum is simply dummy text of the printing and typesetting industry.">}}
+:info-cards{role="success" header="lorem-ipsum" title="What is Lorem Ipsum?" content="Lorem Ipsum is simply dummy text of the printing and typesetting industry."}
 
 
-{{< info_cards role="warning" header="lorem-ipsum" title="What is Lorem Ipsum?" content="Lorem Ipsum is simply dummy text of the printing and typesetting industry.">}}
+:info-cards{role="warning" header="lorem-ipsum" title="What is Lorem Ipsum?" content="Lorem Ipsum is simply dummy text of the printing and typesetting industry."}
 
 
 [Read this for more details and code.](https://binovarghese.com/blog/2023/06/info-card-shortcodes-for-hugo/)
@@ -47,18 +47,15 @@ descr="Lorem Ipsum is simply dummy text of the printing and typesetting industry
 
 ```
 ##### Output
-{{< bs_row >}}
+::bs-row
 
-{{< bs_img_card title="Some" link="https://some.com/"
-descr="Lorem Ipsum is simply dummy text of the printing and typesetting industry." >}}
+:bs-img-card{title="Some" link="https://some.com/" descr="Lorem Ipsum is simply dummy text of the printing and typesetting industry."}
 
-{{< bs_img_card title="Example" link="https://www.example.io/" 
-descr="Lorem Ipsum is simply dummy text of the printing and typesetting industry." >}}
+:bs-img-card{title="Example" link="https://www.example.io/" descr="Lorem Ipsum is simply dummy text of the printing and typesetting industry."}
 
-{{< bs_img_card title="Here" link="https://www.here.com/"
-descr="Lorem Ipsum is simply dummy text of the printing and typesetting industry." >}}
+:bs-img-card{title="Here" link="https://www.here.com/" descr="Lorem Ipsum is simply dummy text of the printing and typesetting industry."}
 
-{{< close_div >}}
+::
 
 [Read this for more details and code.](https://binovarghese.com/blog/2023/01/card-shortcodes-for-hugo/)
 
@@ -75,9 +72,9 @@ Some placeholder content for the collapse component. This panel is hidden by def
 ```
 
 ##### Output
-{{< details "This is the details title (click to expand)" >}}
+::details{summary="This is the details title (click to expand)"}
 Some placeholder content for the collapse component. This panel is hidden by default but revealed when the user activates the relevant trigger.
-{{< /details >}}
+::
  
 
 ### Split
@@ -94,8 +91,9 @@ This is column 2.
 ```
 
 ##### Output
-{{< columns >}}
+::columns
+#left
 This is column 1.
-{{< column >}}
+#right
 This is column 2.
-{{< endcolumns >}}
+::

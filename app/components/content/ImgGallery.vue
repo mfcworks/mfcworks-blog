@@ -1,4 +1,5 @@
 <script setup lang="ts">
+defineOptions({ inheritAttrs: false })
 // Port of lightbi/layouts/shortcodes/img_gallery.html:
 // masonry gallery of every image in a folder, GLightbox on click.
 // Hugo used resources.Match on assets; here the folder listing comes

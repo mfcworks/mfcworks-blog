@@ -1,4 +1,5 @@
 <script setup lang="ts">
+defineOptions({ inheritAttrs: false })
 // Port of the hugo-easy-gallery `gallery` shortcode (dir mode):
 // figures for every image in a directory, humanized file names as captions.
 // Without a dir, renders the slot (figure shortcodes placed inside).
