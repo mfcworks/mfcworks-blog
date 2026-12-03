@@ -13,6 +13,9 @@ useHead({
     { rel: 'alternate', type: 'application/rss+xml', title: 'Lightbi', href: '/index.xml' },
   ],
   script: [
+    // Loaded without defer, as in Hugo's head.html, so the theme is
+    // applied before first paint (lightbi/static/js/dark-mode.js).
+    { src: '/js/dark-mode.js' },
     { src: '/vendor/bootstrap/js/bootstrap.bundle.min.js', defer: true },
     { src: '/vendor/glightbox/js/glightbox.min.js', defer: true },
   ],
