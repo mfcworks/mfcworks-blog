@@ -11,6 +11,11 @@ export default defineAppConfig({
     mainSections: ['posts'],
     dateFormat: '02 January 2006',
     comments: false,
+    // Google Analytics measurement ID (hugo.toml: commented out = disabled).
+    googleAnalytics: '',
+    // Disqus: set a shortname to enable (with params.comments = true).
+    disqusShortname: '',
+    delayDisqus: true,
     readingTime: false,
     wordCount: false,
     hideAuthor: false,

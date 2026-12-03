@@ -72,5 +72,8 @@ const fullUrl = computed(() => ((config.baseURL as string).replace(/\/$/, '')) +
     </div>
   </div>
 
-  <!-- Comments (Disqus) are wired in the final step (Step 22); site params keep comments disabled. -->
+  <DisqusComments
+    v-if="params.comments && params.disqusShortname && item.comments !== false"
+    :item="item"
+  />
 </template>

@@ -4,6 +4,20 @@ export default defineNuxtConfig({
     '@nuxt/content',
     '@nuxtjs/i18n',
   ],
+  runtimeConfig: {
+    public: {
+      // Mirrors app.config values for server routes (RSS / sitemap),
+      // which cannot read app.config. Keep in sync with app/app.config.ts.
+      siteUrl: 'https://lightbi-beta-demo.netlify.app',
+      siteTitle: 'Lightbi',
+      siteDescription: 'A simple hugo theme for personal blogging',
+    },
+  },
+  nitro: {
+    prerender: {
+      routes: ['/index.xml', '/sitemap.xml'],
+    },
+  },
   i18n: {
     // UI strings ported from lightbi/i18n/*.yaml (all 20 languages).
     // Content itself stays in English, as in the Hugo example site.

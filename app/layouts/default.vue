@@ -3,7 +3,15 @@
 // head links/scripts that Hugo's head.html emitted are declared here,
 // nav and footer wrap every page. Page-specific headers are rendered
 // by each page through <PageHeader> (Nuxt layouts receive no page context).
+const appConfig = useAppConfig()
+const gaId = (appConfig.params as any)?.googleAnalytics as string | undefined
 useHead({
+  script: gaId
+    ? [
+        { src: `https://www.googletagmanager.com/gtag/js?id=${gaId}`, async: true },
+        { innerHTML: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', '${gaId}');` },
+      ]
+    : [],
   link: [
     { rel: 'apple-touch-icon', sizes: '180x180', href: '/favicon/apple-touch-icon.png' },
     { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon/favicon-32x32.png' },
