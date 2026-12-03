@@ -1,6 +1,15 @@
 # Lightbi (Hugo) → Nuxt / Nuxt Content 移植ロードマップ
 
 作成: 2026-12-03
+
+## 進捗（2026-12-03 完了）
+
+全22ステップ完了。フェーズ0〜2: Steps 1–14（0def0d0–2ebb652）、
+フェーズ3: Steps 15–19（a93b821–7944dc4）、
+フェーズ4: Steps 20–22（1401b2d / d889ee8 / cfe2a01）。
+最終確認: `npm run build:search`（generate + Pagefind）成功、
+全ルート200、RSS（/index.xml、記事13件）と sitemap（30 URL）を生成、
+20言語のロケールルートとUI文字列を確認済み。
 移植元: `lightbi/` フォルダ = 本家 `binokochumolvarghese/lightbi-hugo` の main ブランチ
 最新版コピー（コミット `eb06426`, 2026-08-27, テーマ **Version 3**）
 
